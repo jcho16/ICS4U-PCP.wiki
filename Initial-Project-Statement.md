@@ -1,7 +1,7 @@
 # Initial Project Statement
 
 ## Objective
-State the goal of this project.  What will you be creating? 
+The goal of this project is to create a Flappy Bird/Copter ripoff for Android devices. The game will include different game modes, unlockable characters/backgrounds, and a multiplayer feature.
 
 ## Motivations
 What are your motivations for your objective?  Why do you wish to create what you have stated.
