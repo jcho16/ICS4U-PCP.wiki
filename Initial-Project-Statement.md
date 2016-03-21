@@ -1,7 +1,7 @@
 # Initial Project Statement
 
 ## Objective
-The goal of this project is to create a Flappy Bird/Copter-inspired game for Android and iOS devices, with the potential for iOS devices as well. The game will include different game modes, unlockable characters/backgrounds, and a multiplayer feature.
+The goal of this project is to create a Flappy Bird/Copter-inspired game for Android devices, with the potential for iOS devices as well. The game will include different game modes, unlockable characters/backgrounds, and a multiplayer feature.
 
 ## Motivations
 The game which we are planning to create is largely inspired by Flappy Bird, a mobile side-scroller that exploded in popularity in 2014 despite its simple mechanics and limited game play. From this, we were inspired to create a similar video game that expands on the same mechanics and includes aspects that enhance the experience, such as an achievement system, customizable characters/themes, different game modes, a multiplayer option, etc. 
