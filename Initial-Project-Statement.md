@@ -19,7 +19,9 @@ Indicate what technology you plan to explore/use:
  * Aspects of Version Control(git/github)
 
 Hardware - Android (Samsung S Models)
+
 IDE - PyCharm
+
 Aspects of Version Control - Git/Github
 
 ## Benefits
