@@ -10,11 +10,17 @@ What are your motivations for your objective?  Why do you wish to create what yo
 What programming languages do you for see learning and/or applying?  Although you are in the initial stages, be as specific as possible:
  * what facets of the language are you using i.e coding packages(i.e pygames, kivi, pysfml), APIs (i.e twitter, instagram, google maps)
 
+If we use Python, the coding package we will probably be using is Kivi.
+
 ## Technology
 Indicate what technology you plan to explore/use:
  * hardware (mobile devices, input controllers)
  * IDE
  * Aspects of Version Control(git/github)
+
+Hardware - Android (Samsung S Models)
+IDE - PyCharm
+Aspects of Version Control - Git/Github
 
 ## Benefits
 How will you benefit from this project?
