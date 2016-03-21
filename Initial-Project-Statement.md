@@ -29,17 +29,16 @@ Aspects of Version Control -  Git/Github for collaboration between group members
 How will you benefit from this project?
 
 There is the possibility for ad revenue.
-We will be able to develop our own knowledge of an different aspect to Python as well through the Kivi coding package.
+We will be able to develop our own knowledge of a different aspect to Python as well through the Kivi coding package.
 
-## Forseeable Challenges
-Indicate any challanges you forsee going into the project
-
-Figuring how to use the Kivi coding package and its connection to Andriod and iOS, as well as its implementation
-Developing the physics calculations for the rise and fall of the character
-The creation of menu items and different stages
+## Foreseeable Challenges
+Indicate any challenges you foresee going into the project
+* Figuring how to use the Kivi coding package and its connection to Android and iOS, as well as its implementation
+* Developing the physics calculations for the rise and fall of the character
+* The creation of menu items and different stages
 
 ## High-Level Learning & Action Outline
-As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  For example, if you were to work towards creating an iOS application, an outline could look like this:
+As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.
  * Brainstorm application functionality - 1 Week
  * Learn Kivi in relation to Python - 3 Weeks
  * Application Mock-Ups - 1 Week
