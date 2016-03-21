@@ -34,12 +34,16 @@ We will be able to develop our own knowledge of an different aspect to Python as
 ## Forseeable Challenges
 Indicate any challanges you forsee going into the project
 
+Figuring how to use the Kivi coding package and its connection to Andriod and iOS, as well as its implementation
+Developing the physics calculations for the rise and fall of the character
+The creation of menu items and different stages
+
 ## High-Level Learning & Action Outline
 As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  For example, if you were to work towards creating an iOS application, an outline could look like this:
  * Brainstorm application functionality - 1 Week
- * Learn Swift - 4 Weeks
+ * Learn Kivi in relation to Python - 3 Weeks
  * Application Mock-Ups - 1 Week
- * Development - 6 Weeks
+ * Development - 7 Weeks
  * Testing & Fixing - 1 Week
  * Documentation - 1 Week
 
