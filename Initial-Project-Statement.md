@@ -1,10 +1,10 @@
 # Initial Project Statement
 
 ## Objective
-The goal of this project is to create a Flappy Bird/Copter ripoff for Android devices. The game will include different game modes, unlockable characters/backgrounds, and a multiplayer feature.
+The goal of this project is to create a Flappy Bird/Copter-inspired game for Android devices. The game will include different game modes, unlockable characters/backgrounds, and a multiplayer feature.
 
 ## Motivations
-What are your motivations for your objective?  Why do you wish to create what you have stated.
+The game which we are planning to create is largely inspired by Flappy Bird, a mobile side-scroller that exploded in popularity in 2014, despite its simple mechanics and limited game play. From this, we were inspired to create a similar video game that expands on the same mechanics and includes aspects that enhance the experience, such as an achievement system, customizable characters/themes, different game modes, a multiplayer option, etc. 
 
 ## Languages
 What programming languages do you for see learning and/or applying?  Although you are in the initial stages, be as specific as possible:
