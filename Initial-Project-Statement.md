@@ -46,7 +46,7 @@ As best you can, provide a general outline of how you will dedicate your time fr
  * Testing & Fixing - 1 Week
  * Documentation - 1 Week
 
-
+Gant chart:
 https://goo.gl/cfPEZs
 
 
